@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00f7ff"/>
+      <stop offset="100%" stop-color="#6f00ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="308" height="168" rx="18" ry="18" fill="none" stroke="url(#g)" stroke-width="3"/>
+  <rect x="10" y="10" width="300" height="160" rx="16" ry="16" fill="#0a0f1b" stroke="#0a0f1b"/>
+  <text x="50%" y="52%" text-anchor="middle" dominant-baseline="middle" font-family="Poppins, Arial, sans-serif" font-size="40" fill="#e6faff" filter="url(#glow)">Dreamcast</text>
+</svg>
